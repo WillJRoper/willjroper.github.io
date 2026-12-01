@@ -22,7 +22,7 @@ document.addEventListener('DOMContentLoaded', function () {
                    'publications.html',
                    'public-engagement.html',
                    'games.html',
-                   "mailto:w.roper@sussex.ac.uk",
+                   "mailto:william.roper@dtc.ox.ac.uk",
                    "https://twitter.com/WillJRoper",
                    "https://github.com/willjroper",
                    "https://www.youtube.com/channel/UCqHvI4oq6PdLR1-jU0pRyng",

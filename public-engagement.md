@@ -93,7 +93,7 @@ A comprehensive exhibit demonstrating the Euclid space mission and state-of-the-
 
 ## Get Involved
 
-Interested in bringing engaging astrophysics content to your institution or organization? Feel free to [reach out](mailto:w.roper@sussex.ac.uk) to discuss potential collaborations.
+Interested in bringing engaging astrophysics content to your institution or organization? Feel free to [reach out](mailto:william.roper@dtc.ox.ac.uk) to discuss potential collaborations.
 
 ---
 

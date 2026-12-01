@@ -4,7 +4,7 @@ title: About Me
 
 # About Me
 
-I am a Computational Astrophysicist and Software Developer with a focus on High Performance Computing, Forward Modelling, and Cosmological Simulations. I am currently a Research Fellow in Extragalactic Astronomy at the University of Sussex, where I study how galaxies form and evolve in the early Universe. My research sits at the intersection of cosmological simulations, software development, and observational astronomy, with a particular focus on the first billion years of cosmic history—a period when the Universe's first galaxies were born and shaped the cosmos we see today.
+I am a Computational Astrophysicist and Software Developer with a focus on High Performance Computing, Forward Modelling, and Cosmological Simulations. I am currently a Research Software Engineer in the [Oxford Research Software Engineering Group (OxRSE)](https://www.rse.ox.ac.uk/dr-will-roper) at the University of Oxford, where I build and optimise research software. I am also a Visiting Researcher at the University of Sussex, where I was previously a Research Fellow in Extragalactic Astronomy, studying how galaxies form and evolve in the early Universe. My research sits at the intersection of cosmological simulations, software development, and observational astronomy, with a particular focus on the first billion years of cosmic history—a period when the Universe's first galaxies were born and shaped the cosmos we see today.
 
 ## Research Interests
 
@@ -24,7 +24,7 @@ A corner stone of my early work has centered on [FLARES](https://flaresimulation
 
 #### SWIFT Development and Zoom Simulations
 
-I am a developer of the [SWIFT](https://gitlab.cosma.dur.ac.uk/swift/swiftsim) simulation code, which is designed to make the most of modenr high-performance computing architectures to run the most efficient and detailed simulations of the Universe. My work in SWIFT focuses on improving the code's zoom simulation capabilities, enabling inexpensive exploration of traditionally intractable simulation regimes. Beyond this zoom simulation work, I also contribute to the broader SWIFT codebase, helping to further optimise its performance and contribute towards the shaping of future national HPC strategy for astrophysical simulations in the UK.
+I am a core maintainer of the open-source [SWIFT](https://www.swiftsim.com/) simulation code, which is designed to make the most of modern high-performance computing architectures to run the most efficient and detailed simulations of the Universe. I lead the development of SWIFT's zoom simulation framework, which lets researchers simulate individual galaxies or regions in detail while retaining the influence of the wider cosmological environment, enabling inexpensive exploration of traditionally intractable simulation regimes. Beyond this zoom simulation work, I also contribute to the broader SWIFT codebase, helping to further optimise its performance and contribute towards the shaping of future national HPC strategy for astrophysical simulations in the UK.
 
 ### Software Development
 
@@ -49,4 +49,4 @@ This work bridges the gap between theory and observation, allowing us to test ou
 
 ## Public Engagement
 
-In addition to research, I am an avid advocate for public engagement and science communication. I regularly participate in outreach activities, including public talks, school visits, and science festivals, to share the excitement of astrophysics with diverse audiences. Beyond these activities, I collaborate with a range of companies from CGI studios to XR production companies to produce new and innovative ways to communicate complex scientific concepts to the public. You can learn more about these projects on my [public engagement page](/public-engagement.html).
+In addition to research, I am an avid advocate for public engagement and science communication. I regularly participate in outreach activities, including public talks, school visits, and science festivals, to share the excitement of astrophysics with diverse audiences. I am also Chief Technical Officer at Syzygy Labs, where I use simulations and interactive technology to bring astrophysics to wider audiences. Beyond these activities, I collaborate with a range of companies from CGI studios to XR production companies to produce new and innovative ways to communicate complex scientific concepts to the public. You can learn more about these projects on my [public engagement page](/public-engagement.html).
