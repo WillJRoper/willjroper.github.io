@@ -10,9 +10,18 @@ I develop and contribute to a range of software tools for astrophysical research
 
 ### SWIFT
 
-[SWIFT](https://gitlab.cosma.dur.ac.uk/swift/swiftsim) (SPH With Inter-dependent Fine-grained Tasking) is a state-of-the-art cosmological hydrodynamics simulation code designed to run efficiently on modern high-performance computing architectures. I lead the development of the zoom simulation framework.
+[SWIFT](https://www.swiftsim.com/) (SPH With Inter-dependent Fine-grained Tasking) is a state-of-the-art open-source cosmological hydrodynamics simulation code designed to run efficiently on modern high-performance computing architectures. I am a core maintainer and lead the development of the zoom simulation framework.
 
+**Website:** [https://www.swiftsim.com/](https://www.swiftsim.com/)
 **Repository:** [https://gitlab.cosma.dur.ac.uk/swift/swiftsim](https://gitlab.cosma.dur.ac.uk/swift/swiftsim)
+
+### SWIFT Tooling
+
+I also maintain a set of tools that make SWIFT easier to run and to show off:
+
+- [**swiftsim-cli**](https://github.com/WillJRoper/swiftsim-cli) - A command-line tool for building, running and analysing SWIFT simulations. It manages any number of independent SWIFT builds, sets up run directories with validated parameter files, generates output-time lists and analyses SWIFT's outputs.
+- [**swift-spiral-gen**](https://github.com/WillJRoper/swift-spiral-gen) - Tools for generating SWIFT initial conditions for spiral disc galaxies, with configurable spiral arms, bars and merger configurations.
+- [**swiftsim-gui**](https://github.com/WillJRoper/swiftsim-gui) - A GUI for running and interacting with live SWIFT simulations, built for the Goodwood Festival of Speed Future Lab.
 
 ## Specialized Tools
 
@@ -21,6 +30,31 @@ I develop and contribute to a range of software tools for astrophysical research
 [MEGA](https://github.com/WillJRoper/mega) is a highly efficient halo finder and merger graph algorithm I developed for analyzing the outputs of cosmological simulations. It identifies dark matter halos and tracks their formation history through cosmic time with a focus on maintaining continuity across a halos complete evolution.
 
 **Repository:** [https://github.com/WillJRoper/mega](https://github.com/WillJRoper/mega)
+
+### Meshmerizer
+
+[Meshmerizer](https://github.com/WillJRoper/meshmerizer) is a C++ accelerated Python package that converts particle-based simulation outputs into STL meshes for visualisation and 3D printing. It uses adaptive particles-to-mesh surface reconstruction to keep memory footprints small while maximising surface fidelity.
+
+**Documentation:** [https://willjroper.github.io/meshmerizer/](https://willjroper.github.io/meshmerizer/)
+**Repository:** [https://github.com/WillJRoper/meshmerizer](https://github.com/WillJRoper/meshmerizer)
+
+### Synterpolate
+
+[Synterpolate](https://github.com/WillJRoper/synterpolate) performs conservative temporal SPH refinement of particle-based simulation snapshots. It resamples star and gas particles to a finer mass resolution while conserving mass exactly and keeping the synthetic particles stable across snapshots.
+
+**Repository:** [https://github.com/WillJRoper/synterpolate](https://github.com/WillJRoper/synterpolate)
+
+### H5nry
+
+[H5nry](https://github.com/WillJRoper/h5nry) (pronounced "Henry") is an AI assistant for investigating HDF5 files in the terminal. It lets you chat with a Large Language Model that can explore file structure, inspect metadata, compute statistics and generate plots, all within configurable memory limits.
+
+**Repository:** [https://github.com/WillJRoper/h5nry](https://github.com/WillJRoper/h5nry)
+
+### N-Body Wars
+
+[N-Body Wars](https://github.com/WillJRoper/nbody-wars) is an educational browser-based Asteroids-like game with real gravitational N-body physics. Every object attracts every other, with a Barnes-Hut C++ engine compiled to WebAssembly.
+
+**Repository:** [https://github.com/WillJRoper/nbody-wars](https://github.com/WillJRoper/nbody-wars)
 
 ### GravyLensing
 
@@ -48,10 +82,14 @@ I maintain several Python packages on PyPI, ranging from astrophysics tools to g
 
 **Install:** `pip install cosmos-synthesizer`
 **PyPI:** [https://pypi.org/project/cosmos-synthesizer/](https://pypi.org/project/cosmos-synthesizer/)
+**Project:** [https://synthesizer-project.github.io/](https://synthesizer-project.github.io/)
+**Papers:** [Roper et al. (2026, JOSS)](https://doi.org/10.21105/joss.09436) and [Lovell et al. (2025, OJAp)](https://doi.org/10.33232/001c.145766)
+
+Synthesizer sits at the centre of a wider [ecosystem of packages](https://github.com/synthesizer-project) that I help develop, including [synference](https://github.com/synthesizer-project/synference) for flexible SED fitting with simulation-based inference (`pip install synference`).
 
 ### h5forest
 
-[**h5forest**](https://pypi.org/project/h5forest/) - A lightweight command-line tool for viewing HDF5 file structures in the terminal. Essential for quickly navigating the complex hierarchical structure of simulation output files.
+[**h5forest**](https://pypi.org/project/h5forest/) - An interactive command-line application for exploring HDF5 files in the terminal. Essential for quickly navigating the complex hierarchical structure of simulation output files.
 
 **Install:** `pip install h5forest`
 **PyPI:** [https://pypi.org/project/h5forest/](https://pypi.org/project/h5forest/)
