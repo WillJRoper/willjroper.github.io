@@ -5,6 +5,7 @@ Reads BibTeX entries and creates a chronologically ordered publication list.
 """
 
 import re
+import unicodedata
 from datetime import datetime
 from typing import Dict, List, Tuple
 
@@ -98,36 +99,35 @@ def parse_bibtex_entry(entry: str) -> Dict:
     return pub
 
 
+# LaTeX accent command -> Unicode combining character
+ACCENTS = {"'": '\u0301', '`': '\u0300', '"': '\u0308', '^': '\u0302',
+           '~': '\u0303', '=': '\u0304', '.': '\u0307', 'v': '\u030c',
+           'c': '\u0327', 'u': '\u0306', 'H': '\u030b', 'r': '\u030a',
+           'k': '\u0328'}
+SPECIAL_LETTERS = {'o': 'ø', 'O': 'Ø', 'l': 'ł', 'L': 'Ł', 'ss': 'ß',
+                   'ae': 'æ', 'AE': 'Æ', 'aa': 'å', 'AA': 'Å'}
+
+# Author lists longer than this are shortened to "first three, et al."
+MAX_AUTHORS = 30
+
+
+def decode_latex_accents(text: str) -> str:
+    r"""Convert LaTeX accents (\'e, \'{e}, \v{s}, \'{\i}, {\o}) to Unicode."""
+    def accent(match):
+        letter = match.group(2) or match.group(3) or match.group(4)
+        return unicodedata.normalize('NFC', letter + ACCENTS[match.group(1)])
+
+    text = re.sub(
+        r"""\\(['`"^~=.]|[vcuHrk](?=\{|\s))\s*"""
+        r"""(?:\{\\?([A-Za-z])\}|\\([ij])(?![A-Za-z])|([A-Za-z]))""",
+        accent, text)
+    return re.sub(r'\\(ss|ae|AE|aa|AA|[oOlL])(?![A-Za-z])',
+                  lambda m: SPECIAL_LETTERS[m.group(1)], text)
+
+
 def format_authors(author_string: str) -> str:
     """Format author names from BibTeX format."""
-    # Replace LaTeX accent commands - handle nested braces
-    # First handle accents with braces
-    author_string = re.sub(r"\\'\\{e\\}", 'é', author_string)
-    author_string = re.sub(r"\\'\{e\}", 'é', author_string)
-    author_string = re.sub(r"\\'{e}", 'é', author_string)
-    author_string = re.sub(r"\\'e", 'é', author_string)
-
-    author_string = re.sub(r"\\`\\{e\\}", 'è', author_string)
-    author_string = re.sub(r"\\`\{e\}", 'è', author_string)
-    author_string = re.sub(r"\\`{e}", 'è', author_string)
-    author_string = re.sub(r"\\`e", 'è', author_string)
-
-    author_string = re.sub(r'\\"\\{o\\}', 'ö', author_string)
-    author_string = re.sub(r'\\"\{o\}', 'ö', author_string)
-    author_string = re.sub(r'\\"{o}', 'ö', author_string)
-    author_string = re.sub(r'\\"o', 'ö', author_string)
-
-    author_string = re.sub(r"\\'\\{a\\}", 'á', author_string)
-    author_string = re.sub(r"\\'\{a\}", 'á', author_string)
-    author_string = re.sub(r"\\'{a}", 'á', author_string)
-    author_string = re.sub(r"\\'a", 'á', author_string)
-
-    author_string = re.sub(r'\\"\{\\i\}', 'í', author_string)
-    author_string = re.sub(r'\\"\{i\}', 'í', author_string)
-    author_string = re.sub(r'\\"\\i', 'í', author_string)
-
-    author_string = re.sub(r'\\v\{s\}', 'š', author_string)
-    author_string = re.sub(r'\\v\{c\}', 'č', author_string)
+    author_string = decode_latex_accents(author_string)
 
     # Remove remaining braces (handle multiple passes for nested braces)
     while '{' in author_string:
@@ -153,6 +153,12 @@ def format_authors(author_string: str) -> str:
             author = f"{parts[1].strip()} {parts[0].strip()}"
         formatted_authors.append(author)
 
+    # Shorten collaboration-sized author lists, keeping my own name visible
+    if len(formatted_authors) > MAX_AUTHORS:
+        me = [a for a in formatted_authors[3:] if a.split()[-1] == 'Roper']
+        short = ', '.join(formatted_authors[:3]) + ', et al.'
+        return short + (f' (including {me[0]})' if me else '')
+
     # Join with commas
     if len(formatted_authors) > 2:
         return ', '.join(formatted_authors[:-1]) + f', & {formatted_authors[-1]}'
@@ -164,11 +170,18 @@ def format_authors(author_string: str) -> str:
 
 def format_title(title: str) -> str:
     """Clean up title formatting."""
+    title = decode_latex_accents(title)
+
     # Replace LaTeX special characters
     title = title.replace('\\textendash', '–')
     title = title.replace('\\ddot{\\mu}', 'μ̈')
     title = title.replace('\\Lambda', 'Λ')
     title = title.replace('LambdaCDM', 'ΛCDM')
+
+    # Flatten simple inline maths
+    for latex, plain in ((r'\sim', '~'), (r'\geq', '≥'), (r'\,', ' '), (r'\rm ', ''),
+                         ('^2', '²'), ('$', '')):
+        title = title.replace(latex, plain)
 
     # Remove \ensuremath
     title = re.sub(r'\\ensuremath\{([^}]+)\}', r'\1', title)
