@@ -55,6 +55,17 @@ Produced by Atlantic Studios together with Google, in collaboration with the Uni
 
 ### Universe Makers (Royal Society Summer Science Exhibition 2026)
 
+<p align="center">
+  <img src="{{ '/pictures/universe_makers.jpeg'  }}" alt="The Universe Makers stand at the Royal Society Summer Science Exhibition" width="45%">
+  <img src="{{ '/pictures/universe_makers_cosmic_web.jpeg'  }}" alt="A young visitor exploring a simulation of the cosmic web at Universe Makers" width="45%">
+</p>
+<p align="center">
+  <img src="{{ '/pictures/universe_makers_sandbox.jpeg'  }}" alt="A visitor pouring sand onto a projected galaxy at Universe Makers" width="45%">
+  <img src="{{ '/pictures/universe_makers_impacts.jpeg'  }}" alt="School children running a giant impact simulation at Universe Makers" width="45%">
+</p>
+
+<p align="center"><em>Photos: Debbie Rowe and Syriol Jones, The Royal Society</em></p>
+
 I co-led [Universe Makers](https://universemakers.org/), an exhibit at the Royal Society Summer Science Exhibition 2026 exploring how the rich Universe we see today came to be, and how we recreate it with supercomputer simulations. The exhibit was a collaboration between the Institute for Computational Cosmology and the Centre for Extragalactic Astronomy at Durham University, Imperial College London, the University of Portsmouth and the University of Sussex.
 
 I led the development of the software behind the exhibit, including the [Universe Engine](https://universemakers.org/engine). With it, visitors could run their own simulations: hunting for the planetary impact that gave rise to our Earth-Moon system, exploring the diversity of galaxies, and tuning a universe's fundamental laws to match our own. The Universe Engine is still available online, so you can try it from the comfort of your own browser.
@@ -103,7 +114,13 @@ You can explore the Euclid imagery from the exhibit yourself on my [interactive 
 **Year:** 2025
 **Topics:** Euclid mission, cosmological simulations, dark Universe
 
-#### Making the Moon (2026)
+#### Moon Makers (2026)
+
+<p align="center">
+  <img src="{{ '/pictures/moon_makers_fos.jpeg'  }}" alt="The Moon Makers exhibit at the Festival of Speed Future Lab" width="30%">
+  <img src="{{ '/pictures/moon_makers_fos_visitors.jpeg'  }}" alt="Visitors colliding planets at the Moon Makers exhibit" width="30%">
+  <img src="{{ '/pictures/moon_makers_fos_team.jpeg'  }}" alt="The Moon Makers team at the Festival of Speed" width="30%">
+</p>
 
 I led a team of astronomers from the University of Sussex, working with researchers at Imperial College London and Durham University, on an exhibit all about the Moon. Our Moon is unusual: we believe it formed following a collision between the young Earth and a Mars-sized object known as Theia. Visitors recreated that formation by colliding planets together, changing how Earth and Theia collide to explore different impact scenarios. In some cases the Earth is effectively destroyed, in others the two bodies simply merge, and only under a narrow range of conditions does a moon like our own form.
 
