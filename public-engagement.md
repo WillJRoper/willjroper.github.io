@@ -4,7 +4,7 @@ title: Public Engagement
 
 # Public Engagement
 
-I'm passionate about making cutting-edge astrophysics research accessible and engaging for everyone. I believe it is our duty to find the most engaging and innovative ways to communicate our research to the public, inspiring curiosity and fostering a deeper understanding of the Universe we inhabit. Below are some of the projects I've been involved in to bring astrophysics to a broader audience.
+I'm passionate about making cutting-edge astrophysics research accessible and engaging for everyone. I believe it is our duty to find the most engaging and innovative ways to communicate our research to the public, inspiring curiosity and fostering a deeper understanding of the Universe we inhabit. Much of this work now happens through Syzygy Labs, where I am Chief Technical Officer, using simulations and interactive technology to bring astrophysics to wider audiences. Below are some of the projects I've been involved in.
 
 ## Media Productions
 
@@ -42,14 +42,26 @@ An immersive XR experience developed in partnership with Atlantic Studios that t
   <img src="{{ '/pictures/cosmos_unseen_bh.jpeg'  }}" alt="Cosmos Unseen: Black Holes XR Experience" width="60%">
 </p>
 
-An educational XR experience created for Galaxy XR that focuses on teaching the public about black holes in an intuitive and interactive way. Users can explore these mysterious objects from formation to their effects on surrounding space, making complex astrophysics concepts accessible through hands-on interaction.
+An educational XR experience that focuses on teaching the public about black holes in an intuitive and interactive way. Users can explore these mysterious objects from formation to their effects on surrounding space, making complex astrophysics concepts accessible through hands-on interaction.
+
+Produced by Atlantic Studios together with Google, in collaboration with the University of Sussex and the Event Horizon Telescope team, it was one of the first experiences made for Android XR, crafted for the launch of the Google and Samsung Android XR headset. It was shown as part of the XR Programme at [SXSW London](https://sxswlondon.com/film-and-tv/xr-cosmos-unseen-black-holes-8d8ade00).
 
 [Available on the Google Play Store.](https://play.google.com/store/apps/details?id=com.atlanticstudios.blackholes&hl=en)
 
-**Platform:** Galaxy XR
+**Platform:** Android XR (Samsung Galaxy XR)
 **Partner:** [Atlantic Studios](https://atlanticstudios.co.uk/work/)
 
 ## Museum & Exhibition Work
+
+### Universe Makers (Royal Society Summer Science Exhibition 2026)
+
+I co-led [Universe Makers](https://universemakers.org/), an exhibit at the Royal Society Summer Science Exhibition 2026 exploring how the rich Universe we see today came to be, and how we recreate it with supercomputer simulations. The exhibit was a collaboration between the Institute for Computational Cosmology and the Centre for Extragalactic Astronomy at Durham University, Imperial College London, the University of Portsmouth and the University of Sussex.
+
+I led the development of the software behind the exhibit, including the [Universe Engine](https://universemakers.org/engine). With it, visitors could run their own simulations: hunting for the planetary impact that gave rise to our Earth-Moon system, exploring the diversity of galaxies, and tuning a universe's fundamental laws to match our own. The Universe Engine is still available online, so you can try it from the comfort of your own browser.
+
+**Year:** 2026
+**Topics:** Cosmological simulations, galaxy formation, planetary impacts
+**Try it:** [Universe Engine](https://universemakers.org/engine)
 
 ### Bluedot Festival 2019-2023
 
@@ -64,12 +76,12 @@ For many years, I led a JWST exhibit at Jodrell Bank's Bluedot Festival, engagin
 
 ### Festival of Speed (FOS) Future Lab
 
-I've contributed to multiple exhibits at the Festival of Science Future Lab, helping to bring the latest astrophysical discoveries to the public. Each year the Future Lab attracts >100,000 visitors over the 4 days of the festival.
+I've led and contributed to multiple exhibits at the Goodwood Festival of Speed Future Lab, the festival's showcase of science and technology, helping to bring the latest astrophysical discoveries to the public. Each year the Future Lab attracts >100,000 visitors over the 4 days of the festival.
 
 #### JWST Exhibit (2023)
 
 <p align="center">
-  <img src="{{ '/pictures/fos_jwst.jpeg'  }}" alt="JWST at Festival of Science" width="60%">
+  <img src="{{ '/pictures/fos_jwst.jpeg'  }}" alt="JWST at Festival of Speed" width="60%">
 </p>
 
 An exhibit showcasing the groundbreaking discoveries from the James Webb Space Telescope. Visitors explored the telescope's capabilities and saw some of the first stunning images of the early Universe with experts on hand to explain the science behind the images. (In the image I am pictured explaining just how large the Universe is...)
@@ -86,8 +98,21 @@ An exhibit showcasing the groundbreaking discoveries from the James Webb Space T
 
 A comprehensive exhibit demonstrating the Euclid space mission and state-of-the-art cosmological simulations. Visitors could explore how Euclid maps the dark Universe, become a gravitational lense to lens images with their own body, contribute to a citizen science project classifying galaxies, and interact with a large-scale SWIFT simulation running in real-time on a supercomputer.
 
+You can explore the Euclid imagery from the exhibit yourself on my [interactive experiences page](/games.html).
+
 **Year:** 2025
 **Topics:** Euclid mission, cosmological simulations, dark Universe
+
+#### Making the Moon (2026)
+
+I led a team of astronomers from the University of Sussex, working with researchers at Imperial College London and Durham University, on an exhibit all about the Moon. Our Moon is unusual: we believe it formed following a collision between the young Earth and a Mars-sized object known as Theia. Visitors recreated that formation by colliding planets together, changing how Earth and Theia collide to explore different impact scenarios. In some cases the Earth is effectively destroyed, in others the two bodies simply merge, and only under a narrow range of conditions does a moon like our own form.
+
+The exhibit ran on [MoonEngine](https://github.com/WillJRoper/FOSMoonEngine), a web app for exploring a library of giant impact simulations, built as a version of the Universe Engine I developed for Universe Makers (see above).
+
+[Read more from the University of Sussex.](https://www.sussex.ac.uk/broadcast/read/71008)
+
+**Year:** 2026
+**Topics:** Moon formation, giant impacts, planetary simulations
 
 ---
 
