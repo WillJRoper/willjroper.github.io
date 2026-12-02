@@ -4,7 +4,7 @@ title: Public Engagement
 
 # Public Engagement
 
-I'm passionate about making cutting-edge astrophysics research accessible and engaging for everyone. I believe it is our duty to find the most engaging and innovative ways to communicate our research to the public, inspiring curiosity and fostering a deeper understanding of the Universe we inhabit. Much of this work now happens through Syzygy Labs, where I am Chief Technical Officer, using simulations and interactive technology to bring astrophysics to wider audiences. Below are some of the projects I've been involved in.
+I'm passionate about making cutting-edge astrophysics research accessible and engaging for everyone. I believe it is our duty to find the most engaging and innovative ways to communicate our research to the public, inspiring curiosity and fostering a deeper understanding of the Universe we inhabit. Much of this work now happens through [Syzygy Labs](https://syzygy-labs.uk/), where I am Chief Technical Officer, using simulations and interactive technology to bring astrophysics to wider audiences. Below are some of the projects I've been involved in.
 
 ## Media Productions
 
@@ -44,7 +44,9 @@ An immersive XR experience developed in partnership with Atlantic Studios that t
 
 An educational XR experience that focuses on teaching the public about black holes in an intuitive and interactive way. Users can explore these mysterious objects from formation to their effects on surrounding space, making complex astrophysics concepts accessible through hands-on interaction.
 
-Produced by Atlantic Studios together with Google, in collaboration with the University of Sussex and the Event Horizon Telescope team, it was one of the first experiences made for Android XR, crafted for the launch of the Google and Samsung Android XR headset. It was shown as part of the XR Programme at [SXSW London](https://sxswlondon.com/film-and-tv/xr-cosmos-unseen-black-holes-8d8ade00).
+Produced by Atlantic Studios together with Google, in collaboration with the University of Sussex and the Event Horizon Telescope team, it was one of the first experiences made for Android XR, crafted for the launch of the Google and Samsung Android XR headset. Through Syzygy Labs we provided the scientific and technical direction behind Atlantic Studios' immersive storytelling.
+
+Cosmos Unseen: Black Holes won [Best in Show in the Immersive Pavilion at SIGGRAPH 2026](https://blog.siggraph.org/2026/09/excellence-on-display-recognizing-the-siggraph-2026-award-winners.html/) and was an official XR selection at [SXSW London](https://sxswlondon.com/film-and-tv/xr-cosmos-unseen-black-holes-8d8ade00).
 
 [Available on the Google Play Store.](https://play.google.com/store/apps/details?id=com.atlanticstudios.blackholes&hl=en)
 

@@ -4,7 +4,14 @@ title: About Me
 
 # About Me
 
-I am a Computational Astrophysicist and Software Developer with a focus on High Performance Computing, Forward Modelling, and Cosmological Simulations. I am currently a Research Software Engineer in the [Oxford Research Software Engineering Group (OxRSE)](https://www.rse.ox.ac.uk/dr-will-roper) at the University of Oxford, where I build and optimise research software. I am also a Visiting Researcher at the University of Sussex, where I was previously a Research Fellow in Extragalactic Astronomy, studying how galaxies form and evolve in the early Universe. My research sits at the intersection of cosmological simulations, software development, and observational astronomy, with a particular focus on the first billion years of cosmic history—a period when the Universe's first galaxies were born and shaped the cosmos we see today.
+I am a Computational Astrophysicist and Software Developer with a focus on High Performance Computing, Forward Modelling, and Cosmological Simulations. I am currently a Research Software Engineer in the [Oxford Research Software Engineering Group (OxRSE)](https://www.rse.ox.ac.uk/dr-will-roper) at the University of Oxford, where I build and optimise research software across disciplines. I am also a Visiting Researcher at the University of Sussex, where I was previously a Research Fellow in Extragalactic Astronomy, studying how galaxies form and evolve in the early Universe. My research sits at the intersection of cosmological simulations, software development, and observational astronomy, with a particular focus on the first billion years of cosmic history—a period when the Universe's first galaxies were born and shaped the cosmos we see today.
+
+## Research Software Engineering
+
+At OxRSE I apply the same high-performance computing and software engineering skills well beyond astrophysics. Recent projects include:
+
+- **Protein structure prediction at scale**: pushing AlphaFold and OpenFold to very long sequences of more than 5000 tokens, where memory becomes the limiting factor.
+- **Colon cancer cell classification**: developing machine learning models that classify colon cancer cells using continual learning.
 
 ## Research Interests
 
@@ -35,7 +42,7 @@ Beyond this zoom simulation work, I also contribute to the broader SWIFT codebas
 
 #### Simulation Ensembles and Emulation
 
-Inferring cosmology and galaxy formation physics from observations needs predictions across thousands of different model universes, far beyond what can be afforded with large periodic simulations. Taking the FLARES idea further, I work on running ensembles of around a thousand zoom simulations spanning both cosmological and galaxy formation parameters, and using them to train emulators of global distribution functions such as halo mass functions, stellar mass functions and luminosity functions. This delivers gigaparsec-scale statistics for a tiny fraction of the cost of running the equivalent boxes, and pairs naturally with forward modelling so that observables can be emulated directly.
+Inferring cosmology and galaxy formation physics from observations needs predictions across thousands of different model universes, far beyond what can be afforded with large periodic simulations. Taking the FLARES idea further, I am part of the TESSERA project, which uses my SWIFT zoom simulation framework to run ensembles of around a thousand zoom simulations spanning both cosmological and galaxy formation parameters, and uses them to train emulators of global distribution functions such as halo mass functions, stellar mass functions and luminosity functions. This delivers gigaparsec-scale statistics for a tiny fraction of the cost of running the equivalent boxes, and pairs naturally with forward modelling so that observables can be emulated directly.
 
 ### Software Development
 
@@ -70,4 +77,4 @@ Recent talks include *Doing Astrophysics As A Cheapskate*, given as a colloquium
 
 ## Public Engagement
 
-In addition to research, I am an avid advocate for public engagement and science communication. I regularly participate in outreach activities, including public talks, school visits, and science festivals, to share the excitement of astrophysics with diverse audiences. I am also Chief Technical Officer at Syzygy Labs, where I use simulations and interactive technology to bring astrophysics to wider audiences. Beyond these activities, I collaborate with a range of companies from CGI studios to XR production companies to produce new and innovative ways to communicate complex scientific concepts to the public. Most recently, I co-led [Universe Makers](https://universemakers.org/) at the Royal Society Summer Science Exhibition 2026, leading the development of its software, and led the Moon Makers exhibit in the Future Lab at the Goodwood Festival of Speed. You can learn more about these projects on my [public engagement page](/public-engagement.html).
+In addition to research, I am an avid advocate for public engagement and science communication. I regularly participate in outreach activities, including public talks, school visits, and science festivals, to share the excitement of astrophysics with diverse audiences. I am also Chief Technical Officer at [Syzygy Labs](https://syzygy-labs.uk/), where we design and build technical exhibits for science museums, research organisations and companies, using simulations and interactive technology to bring astrophysics to wider audiences. Beyond these activities, I collaborate with a range of companies from CGI studios to XR production companies to produce new and innovative ways to communicate complex scientific concepts to the public. Most recently, I co-led [Universe Makers](https://universemakers.org/) at the Royal Society Summer Science Exhibition 2026, leading the development of its software, and led the Moon Makers exhibit in the Future Lab at the Goodwood Festival of Speed. You can learn more about these projects on my [public engagement page](/public-engagement.html).
