@@ -10,7 +10,7 @@ I am a Computational Astrophysicist and Software Developer with a focus on High 
 
 ### Galaxy Formation and Evolution
 
-My primary research focuses on understanding the physical processes that govern galaxy formation and evolution during the Epoch of Reionisation (z > 5). During this critical period, the first stars and galaxies formed, transforming the Universe from a dark, neutral state into the transparent, ionised environment we observe today. Since these galaxies evolve on distinctly inhuman spatial and temporal scales, I create computational laboratories to study their formation and evolution-Cosmological hydrodynamical simulations.
+My primary research focuses on understanding the physical processes that govern galaxy formation and evolution during the Epoch of Reionisation (z > 5). During this critical period, the first stars and galaxies formed, transforming the Universe from a dark, neutral state into the transparent, ionised environment we observe today. Since these galaxies evolve on distinctly inhuman spatial and temporal scales, I create computational laboratories to study their formation and evolution—cosmological hydrodynamical simulations.
 
 Key questions I'm working to answer include:
 
@@ -20,7 +20,7 @@ Key questions I'm working to answer include:
 
 #### FLARES: First Light And Reionisation Epoch Simulations
 
-A corner stone of my early work has centered on [FLARES](https://flaresimulations.github.io/), a suite of cosmological hydrodynamical zoom simulations I co-developed and analysed to probe galaxy formation and evolution at z ≥ 5. FLARES uses a novel approach: rather than simulating a single large volume, we run 40 high-resolution zoom simulations of overdense and underdense regions selected from a large parent volume. This technique allows us to capture the full range of cosmic environments while maintaining the resolution needed to model individual galaxies accurately.
+A cornerstone of my early work has centred on [FLARES](https://flaresimulations.github.io/), a suite of cosmological hydrodynamical zoom simulations I co-developed and analysed to probe galaxy formation and evolution at z ≥ 5. FLARES uses a novel approach: rather than simulating a single large volume, we run 40 high-resolution zoom simulations of overdense and underdense regions selected from a large parent volume. This technique allows us to capture the full range of cosmic environments while maintaining the resolution needed to model individual galaxies accurately.
 
 #### SWIFT Development and Zoom Simulations
 
@@ -33,6 +33,8 @@ Beyond SWIFT, I'm passionate about developing efficient, user-friendly tools for
 - I am lead developer of [Synthesizer](https://github.com/synthesizer-project/synthesizer), a C++ accelerated Python package for forward modelling theory into synthetic observations. `Synthesizer` is a fast and flexible tool designed to efficiently vary modelling assumptions while modelling both parametric models and the results of large cosmological simulations.
 
 - I'm the lead developer of [MEGA](https://github.com/WillJRoper/mega), a fast and memory-efficient halo finder and merger graph algorithm designed specifically for zoom simulations. MEGA enables researchers to track the formation history of dark matter halos and their host galaxies across cosmic time, providing crucial insights into how structure forms in the Universe.
+
+- I build tooling around these codes, including [swiftsim-cli](https://github.com/WillJRoper/swiftsim-cli) for building, running and analysing SWIFT simulations, [Meshmerizer](https://github.com/WillJRoper/meshmerizer) for turning particle-based simulations into 3D-printable meshes, and [h5forest](https://github.com/WillJRoper/h5forest) for exploring HDF5 files in the terminal.
 
 - More generally, I maintain several Python packages addressing a range of use cases from CLI utilities to novelty packages. For more details see my [software page](/software.html).
 
@@ -47,6 +49,12 @@ A crucial aspect of my work involves "forward modelling"—taking simulation out
 
 This work bridges the gap between theory and observation, allowing us to test our galaxy formation models against real observations from a range of facilities, including the Hubble Space Telescope and the James Webb Space Telescope.
 
+## Training and Talks
+
+As part of the OxRSE group I lead training on a wide range of research software topics, helping researchers write better software. Much of this training is delivered through [Gutenberg](https://train.rse.ox.ac.uk/), OxRSE's open training platform. I also run workshops on using SWIFT, including a hands-on introduction to [running zoom simulations](https://github.com/WillJRoper/swift-zoom-workshop).
+
+Recent talks include *Doing Astrophysics As A Cheapskate*, given as a colloquium at Durham ([October 2026](https://willjroper.github.io/DurhamColloquium_10-26_Cheapskate/)) and a seminar at Nottingham ([November 2026](https://willjroper.github.io/NottinghamSeminar_11-18_Cheapskate/)).
+
 ## Public Engagement
 
-In addition to research, I am an avid advocate for public engagement and science communication. I regularly participate in outreach activities, including public talks, school visits, and science festivals, to share the excitement of astrophysics with diverse audiences. I am also Chief Technical Officer at Syzygy Labs, where I use simulations and interactive technology to bring astrophysics to wider audiences. Beyond these activities, I collaborate with a range of companies from CGI studios to XR production companies to produce new and innovative ways to communicate complex scientific concepts to the public. You can learn more about these projects on my [public engagement page](/public-engagement.html).
+In addition to research, I am an avid advocate for public engagement and science communication. I regularly participate in outreach activities, including public talks, school visits, and science festivals, to share the excitement of astrophysics with diverse audiences. I am also Chief Technical Officer at Syzygy Labs, where I use simulations and interactive technology to bring astrophysics to wider audiences. Beyond these activities, I collaborate with a range of companies from CGI studios to XR production companies to produce new and innovative ways to communicate complex scientific concepts to the public. Most recently, I co-led [Universe Makers](https://universemakers.org/) at the Royal Society Summer Science Exhibition 2026, leading the development of its software, and led the Moon Makers exhibit in the Future Lab at the Goodwood Festival of Speed. You can learn more about these projects on my [public engagement page](/public-engagement.html).
