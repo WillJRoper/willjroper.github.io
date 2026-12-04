@@ -229,23 +229,6 @@ video {
     z-index: 1;
 }
 
-.conference-logo {
-    display: block;
-    margin: 20px auto;
-    width: 80%;
-    max-width: 600px;
-    height: auto;
-    /* Ensures aspect ratio is maintained */
-}
-
-.jms {
-    width: 50%;
-    max-width: 300px;
-    border-radius: 10px;
-    display: block;
-    margin: auto;
-}
-
 /* Burger Menu Styles - Liquid Glass Effect */
 .burger-menu {
     position: fixed;
